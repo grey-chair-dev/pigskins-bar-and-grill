@@ -1,109 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # Pigskins Bar & Grill
 
-Marketing website for Pigskins Bar & Grill, built with **React + TypeScript + Vite**.
+Website for a Cincinnati sports bar: menu, game-day events and location.
 
-## Index
+<p align="center"><img src="docs/screenshot.png" width="760" alt="Home page of Pigskins Bar & Grill"></p>
 
-- [Tech Stack](#tech-stack)
-- [Requirements](#requirements)
-- [Getting Started](#getting-started)
-- [Available Scripts](#available-scripts)
-- [Routing Notes](#routing-notes)
-- [Project Structure](#project-structure)
-- [Build & Deploy](#build--deploy)
+## Run it
 
-## Tech Stack
-
-- **Vite** (dev server + build)
-- **React** (TypeScript)
-- **React Router** (client-side routing)
-- **lucide-react** (icons)
-
-## Requirements
-
-- **Node.js** (LTS recommended)
-
-## Getting Started
-
-1. Install dependencies:
+You need Node.js 18 or newer.
 
 ```bash
+git clone https://github.com/grey-chair-dev/pigskins-bar-and-grill.git
+cd pigskins-bar-and-grill
 npm install
-```
-
-2. Start the dev server:
-
-```bash
 npm run dev
 ```
 
-3. Open the app:
+Open <http://localhost:3000>.
 
-- `http://localhost:3000`
+`npm run build` writes the static site to `dist/`, and `npm run preview` serves that build.
 
-## Available Scripts
+## What is in it
 
-- **dev**: Start Vite dev server
+Pages: home, menu, events, about, contact. A score ticker runs across the top.
 
-```bash
-npm run dev
-```
+Built with React, TypeScript and Vite.
 
-- **build**: Build for production
+## Before you publish
 
-```bash
-npm run build
-```
-
-- **preview**: Preview the production build locally
-
-```bash
-npm run preview
-```
-
-## Routing Notes
-
-This app uses **hash-based routing** (`HashRouter`) to work well on static hosts (no special server rewrite rules required).
-
-Routes are defined in `App.tsx`:
-
-- `/` (Home)
-- `/menu`
-- `/events`
-- `/about`
-- `/contact`
-
-## Project Structure
-
-```text
-.
-├── components/        # shared UI + layout
-├── pages/             # route pages
-├── services/          # client-side services (currently no AI service)
-├── App.tsx            # routes + app shell
-├── index.tsx          # app entry
-├── constants.tsx      # shared constants
-├── types.ts           # shared TS types
-└── vite.config.ts     # Vite config
-```
-
-## Build & Deploy
-
-1. Build:
-
-```bash
-npm run build
-```
-
-2. Deploy the `dist/` folder to your static host (Netlify, Vercel static export, Cloudflare Pages, S3, etc.).
-
-3. Optional local sanity check:
-
-```bash
-npm run preview
-```
-
+- **Phone numbers are 555 placeholders.** Replace them.
+- Page addresses use `#/…` (hash routing).
